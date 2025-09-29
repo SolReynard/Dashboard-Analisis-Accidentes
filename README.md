@@ -4,8 +4,8 @@ Este repositorio contiene un dashboard interactivo desarrollado en Power BI para
 
 ## 📁 Contenido del repositorio
 
-- `Accidentes_Carreteras.pbix`: Archivo principal del dashboard.
-- `/images`: Capturas de pantalla del dashboard.
+- `Análisis Accidentes.pbix`: Archivo principal del dashboard.
+-  Capturas de pantalla del dashboard.
 - `README.md`: Documentación del proyecto.
 
 ## 🎯 Objetivo del análisis
